@@ -1,0 +1,13 @@
+/build/
+/dist/
+/install-backups/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+*.user
+*.dll
+*.exe
+*.pdb
+*.mdb
